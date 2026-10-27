@@ -47,9 +47,9 @@ The ID is what you use in commands, like `/noteworthy play mysongs:my_song`. Fil
 
 1. Open your world folder: in the world list, select your world, click **Edit** then **Open World Folder**. You can also go to `.minecraft/saves/<your world>/`.
 2. Put your datapack in the `datapacks` folder.
-3. In game, run `/reload`.
+3. In game, run `/noteworthy reload`.
 
-On a server, put it in `world/datapacks/` and run `/reload` from the console or as an OP.
+On a server, put it in `world/datapacks/` and run `/noteworthy reload` from the console or as an OP.
 
 ## Checking your songs
 
@@ -62,14 +62,14 @@ On a server, put it in `world/datapacks/` and run `/reload` from the console or 
   - `Tempo must be at least 1`
   - `Song has no parts`
 
-The other songs still load normally. Fix the file and run `/reload` again.
+The other songs still load normally. Fix the file and run `/noteworthy reload` again.
 
 Your log is in `.minecraft/logs/latest.log` (or `logs/latest.log` on a server).
 
 ## Editing and removing songs
 
-- Edit a file and run `/reload`: a jukebox playing that song switches to the new version right away, at the same time position.
-- If you remove a song while a jukebox is playing it, that jukebox stops after `/reload`.
+- Edit a file and run `/noteworthy reload`: a jukebox playing that song switches to the new version right away, at the same time position.
+- If you remove a song while a jukebox is playing it, that jukebox stops after `/noteworthy reload`.
 
 ## Replacing a built-in song
 
