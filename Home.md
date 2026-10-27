@@ -27,6 +27,6 @@ Noteworthy is a Minecraft mod for Forge, NeoForge and Fabric that adds a jukebox
 }
 ```
 
-3. Run `/reload` in game, open a Noteworthy Jukebox and your song is in the list.
+3. Run `/noteworthy reload` in game, open a Noteworthy Jukebox and your song is in the list.
 
 For everything else about the mod (features, commands, building), see the [README](https://github.com/Maxime66410/Noteworthy#readme).
